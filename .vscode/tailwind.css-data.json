@@ -1,0 +1,21 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@custom-variant",
+      "description": "Define a custom variant in Tailwind CSS v4"
+    },
+    {
+      "name": "@theme",
+      "description": "Reference design tokens from your theme in Tailwind CSS v4"
+    },
+    {
+      "name": "@utility",
+      "description": "Define a custom utility class in Tailwind CSS v4"
+    },
+    {
+      "name": "@apply",
+      "description": "Apply utility styles in Tailwind CSS"
+    }
+  ]
+}
